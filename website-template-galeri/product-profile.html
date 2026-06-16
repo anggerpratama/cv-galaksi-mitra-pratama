@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenGrow | Pupuk Organik untuk Tanaman Lebih Subur</title>
+    <meta name="description"
+        content="Pupuk organik cair GreenGrow—komposisi alami, ramah lingkungan, dan terbukti meningkatkan hasil panen. Hubungi kami untuk konsultasi." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        leaf: "#166534",
+                        moss: "#14532d",
+                        sprout: "#22c55e",
+                        mintlight: "#ecfdf5",
+                        forest: "#052e16"
+                    },
+                    fontFamily: {
+                        display: ["DM Sans", "system-ui", "sans-serif"]
+                    }
+                }
+            }
+        };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", system-ui, sans-serif;
+        }
+
+        .hero-video {
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="bg-mintlight text-slate-800 antialiased font-display">
+
+    <!-- 1. Header -->
+    <header class="relative min-h-screen flex items-center overflow-hidden">
+        <video class="hero-video absolute inset-0 z-0 h-full w-full" autoplay muted loop playsinline
+            poster="https://images.pexels.com/photos/2132171/pexels-photo-2132171.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            aria-hidden="true">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-green-wheat-field-swaying-in-the-breeze-40885-large.mp4" type="video/mp4" />
+        </video>
+        <div class="absolute inset-0 z-[1] bg-gradient-to-r from-forest/95 via-moss/80 to-moss/60"></div>
+
+        <nav class="absolute top-0 left-0 right-0 z-20 border-b border-white/10 bg-forest/40 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+                <a href="#" class="flex items-center gap-2 text-white font-bold text-lg tracking-tight">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sprout/20 text-sprout ring-1 ring-sprout/40">🌿</span>
+                    GreenGrow
+                </a>
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-emerald-100/90">
+                    <a href="#tentang" class="hover:text-white transition">Tentang Produk</a>
+                    <a href="#unggul" class="hover:text-white transition">Unggul &amp; Kekurangan</a>
+                    <a href="#cara" class="hover:text-white transition">Cara Pakai</a>
+                    <a href="#testimoni" class="hover:text-white transition">Testimoni</a>
+                    <a href="#kontak" class="hover:text-white transition">Kontak</a>
+                </div>
+                <a href="#form-hubungi"
+                    class="rounded-lg bg-sprout px-4 py-2 text-sm font-semibold text-forest shadow-lg shadow-sprout/20 hover:bg-emerald-400 transition">Hubungi Kami</a>
+            </div>
+        </nav>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16 md:pb-24 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="text-white">
+                    <p class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-emerald-100 backdrop-blur-sm">
+                        <span class="h-2 w-2 rounded-full bg-sprout animate-pulse"></span>
+                        Pupuk organik cair — 100% bahan alami
+                    </p>
+                    <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]">
+                        Suburkan tanaman dengan
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-sprout to-emerald-200">GreenGrow Organik</span>
+                    </h1>
+                    <p class="mt-6 text-lg text-emerald-100/90 max-w-xl leading-relaxed">
+                        Larutan nutrisi lengkap untuk pertumbuhan akar, daun, dan bunga. Cocok untuk sayuran,
+                        buah-buahan, hiasan, hingga tanaman hias indoor. Formula cair praktis dan mudah dosis.
+                    </p>
+                    <ul class="mt-8 space-y-3 text-emerald-50/95 text-sm sm:text-base">
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sprout/30 text-sprout">✓</span>
+                            NPK seimbang + asam humat &amp; mikro nutrisi
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sprout/30 text-sprout">✓</span>
+                            Tanpa bau menyengat — aman untuk keluarga
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sprout/30 text-sprout">✓</span>
+                            Pengiriman ke Jabodetabek &amp; sekitarnya
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="form-hubungi" class="lg:justify-self-end w-full max-w-md">
+                    <div class="rounded-2xl border border-white/20 bg-white/95 p-6 sm:p-8 shadow-2xl shadow-black/30 backdrop-blur-xl">
+                        <h2 class="text-xl font-bold text-leaf">Hubungi kami</h2>
+                        <p class="mt-1 text-sm text-slate-600">Isi formulir—tim kami akan membalas via WhatsApp atau email dalam 1×24 jam.</p>
+                        <form id="contactForm" class="mt-6 space-y-4">
+                            <div>
+                                <label for="nama" class="block text-xs font-semibold uppercase tracking-wide text-slate-500">Nama</label>
+                                <input type="text" id="nama" name="nama" required
+                                    class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 outline-none ring-sprout/30 focus:ring-2" placeholder="Nama lengkap" />
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs font-semibold uppercase tracking-wide text-slate-500">Email</label>
+                                <input type="email" id="email" name="email" required
+                                    class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 outline-none ring-sprout/30 focus:ring-2" placeholder="nama@email.com" />
+                            </div>
+                            <div>
+                                <label for="telepon" class="block text-xs font-semibold uppercase tracking-wide text-slate-500">WhatsApp</label>
+                                <input type="tel" id="telepon" name="telepon" required
+                                    class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 outline-none ring-sprout/30 focus:ring-2" placeholder="08xxxxxxxxxx" />
+                            </div>
+                            <div>
+                                <label for="pesan" class="block text-xs font-semibold uppercase tracking-wide text-slate-500">Pesan</label>
+                                <textarea id="pesan" name="pesan" rows="3" required
+                                    class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-800 outline-none ring-sprout/30 focus:ring-2 resize-y"
+                                    placeholder="Contoh: minta penawaran 10 botol ke Bogor"></textarea>
+                            </div>
+                            <button type="submit"
+                                class="w-full rounded-xl bg-gradient-to-r from-leaf to-moss py-3.5 font-semibold text-white shadow-lg shadow-leaf/30 transition hover:brightness-110">
+                                Kirim permintaan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Tentang Produk -->
+        <section id="tentang" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-leaf tracking-tight">Tentang produk</h2>
+                    <p class="mt-4 text-slate-600 text-lg">
+                        GreenGrow Organik adalah pupuk cair hasil fermentasi kompos dan ekstrak alga, diformulasikan untuk mendukung fase vegetatif dan generatif tanaman secara bertahap.
+                    </p>
+                </div>
+
+                <div class="mt-14 grid md:grid-cols-2 gap-10 lg:gap-14">
+                    <div class="rounded-2xl border border-emerald-100 bg-mintlight/60 p-8 ring-1 ring-emerald-100/80">
+                        <h3 class="text-lg font-bold text-moss flex items-center gap-2">
+                            <span class="text-2xl" aria-hidden="true">🧪</span>
+                            Komposisi (contoh)
+                        </h3>
+                        <ul class="mt-6 space-y-4 text-slate-700">
+                            <li class="flex justify-between gap-4 border-b border-emerald-200/60 pb-3">
+                                <span>Nitrogen (N)</span>
+                                <span class="font-semibold text-leaf">3,5%</span>
+                            </li>
+                            <li class="flex justify-between gap-4 border-b border-emerald-200/60 pb-3">
+                                <span>Fosfor (P₂O₅)</span>
+                                <span class="font-semibold text-leaf">2,8%</span>
+                            </li>
+                            <li class="flex justify-between gap-4 border-b border-emerald-200/60 pb-3">
+                                <span>Kalium (K₂O)</span>
+                                <span class="font-semibold text-leaf">3,2%</span>
+                            </li>
+                            <li class="flex justify-between gap-4 border-b border-emerald-200/60 pb-3">
+                                <span>Asam humat / fulvat</span>
+                                <span class="font-semibold text-leaf">1,2%</span>
+                            </li>
+                            <li class="flex justify-between gap-4 pb-1">
+                                <span>Mikro: Zn, Fe, Mn</span>
+                                <span class="font-semibold text-leaf">trace</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-xs text-slate-500">*Angka ilustrasi untuk demo landing page—sesuaikan dengan label resmi produk Anda.</p>
+                    </div>
+
+                    <div class="rounded-2xl border border-emerald-100 bg-gradient-to-br from-leaf to-moss p-8 text-white shadow-xl shadow-leaf/20">
+                        <h3 class="text-lg font-bold flex items-center gap-2">
+                            <span class="text-2xl" aria-hidden="true">💰</span>
+                            Harga (contoh)
+                        </h3>
+                        <div class="mt-8 space-y-6">
+                            <div class="rounded-xl bg-white/10 p-5 backdrop-blur-sm ring-1 ring-white/15">
+                                <p class="text-sm text-emerald-100">Botol 500 ml</p>
+                                <p class="mt-1 text-3xl font-bold">Rp 45.000</p>
+                            </div>
+                            <div class="rounded-xl bg-white/10 p-5 backdrop-blur-sm ring-1 ring-white/15">
+                                <p class="text-sm text-emerald-100">Jerigen 5 liter</p>
+                                <p class="mt-1 text-3xl font-bold">Rp 320.000</p>
+                                <p class="mt-2 text-xs text-emerald-200/90">Hemat ~28% vs beli ecer</p>
+                            </div>
+                            <div class="rounded-xl bg-sprout/20 p-5 ring-1 ring-sprout/40">
+                                <p class="text-sm font-medium text-emerald-100">Paket kebun / grosir</p>
+                                <p class="mt-1 text-lg font-semibold">Mulai 20 L — hubungi untuk harga khusus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Keunggulan & Kekurangan -->
+        <section id="unggul" class="py-20 sm:py-24 bg-mintlight/80 border-y border-emerald-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-leaf tracking-tight text-center">Keunggulan &amp; kekurangan</h2>
+                <p class="mt-3 text-center text-slate-600 max-w-2xl mx-auto">
+                    Kami jujur soal batas produk agar Anda bisa memutuskan dengan tepat.
+                </p>
+
+                <div class="mt-14 grid md:grid-cols-2 gap-8">
+                    <div class="rounded-2xl bg-white p-8 shadow-lg shadow-emerald-900/5 ring-1 ring-emerald-100">
+                        <h3 class="text-xl font-bold text-moss flex items-center gap-2">
+                            <span class="h-10 w-10 rounded-full bg-emerald-100 flex items-center justify-center text-leaf">+</span>
+                            Keunggulan
+                        </h3>
+                        <ul class="mt-6 space-y-4 text-slate-700">
+                            <li class="flex gap-3">
+                                <span class="text-sprout font-bold">•</span>
+                                <span>Mudah dilarutkan dan diserap tanaman; cocok untuk semprot daun maupun kocor media.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-sprout font-bold">•</span>
+                                <span>Meningkatkan aktivitas mikroba tanah jika dipadukan dengan kompos matang.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-sprout font-bold">•</span>
+                                <span>Aroma ringan; tidak membutuhkan APD khusus untuk penggunaan rumahan.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-sprout font-bold">•</span>
+                                <span>Varian kemasan dari 500 ml hingga jerigen untuk kebun skala kecil–menengah.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl bg-white p-8 shadow-lg shadow-emerald-900/5 ring-1 ring-amber-100/80 border border-amber-100/50">
+                        <h3 class="text-xl font-bold text-amber-900 flex items-center gap-2">
+                            <span class="h-10 w-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-700">−</span>
+                            Kekurangan / catatan
+                        </h3>
+                        <ul class="mt-6 space-y-4 text-slate-700">
+                            <li class="flex gap-3">
+                                <span class="text-amber-600 font-bold">•</span>
+                                <span>Hasil tidak instan seperti pupuk sintetis tinggi dosis—biasanya terlihat jelas dalam 2–4 minggu.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-amber-600 font-bold">•</span>
+                                <span>Perlu penyimpanan di tempat sejuk; hindari sinar matahari langsung pada kemasan plastik.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-amber-600 font-bold">•</span>
+                                <span>Untuk tanaman sangat spesifik (mis. anggrek), dosis mungkin perlu disesuaikan.</span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-amber-600 font-bold">•</span>
+                                <span>Ketersediaan stok jerigen besar terkadang terbatas di musim ramai.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Cara penggunaan — timeline -->
+        <section id="cara" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-leaf tracking-tight text-center">Cara penggunaan</h2>
+                <p class="mt-3 text-center text-slate-600 max-w-xl mx-auto">
+                    Ikuti urutan berikut untuk hasil optimal pada tanaman dalam pot maupun bedengan.
+                </p>
+
+                <!-- Timeline rel kiri: teks memakai sisa lebar penuh (hindari kolom ~50% yang menyempitkan isi) -->
+                <div class="mt-14 max-w-3xl mx-auto relative">
+                    <div class="pointer-events-none absolute left-5 top-4 bottom-4 w-0.5 -translate-x-1/2 bg-gradient-to-b from-sprout via-leaf to-moss rounded-full" aria-hidden="true"></div>
+
+                    <ol class="relative space-y-8 sm:space-y-10">
+                        <li class="relative flex gap-5 sm:gap-8 items-start">
+                            <span class="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sprout text-white text-sm font-bold ring-4 ring-white shadow-md">1</span>
+                            <div class="flex-1 min-w-0 pt-0.5 text-left">
+                                <span class="text-sm font-semibold text-sprout uppercase tracking-wide">Langkah 1</span>
+                                <p class="mt-1 font-bold text-moss text-lg">Siapkan larutan</p>
+                                <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">Campur 10 ml GreenGrow per 1 liter air bersih, atau ikuti takaran pada kemasan.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex gap-5 sm:gap-8 items-start">
+                            <span class="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white border-2 border-leaf text-leaf text-sm font-bold ring-4 ring-white shadow-md">2</span>
+                            <div class="flex-1 min-w-0 pt-0.5 text-left">
+                                <span class="text-sm font-semibold text-sprout uppercase tracking-wide">Langkah 2</span>
+                                <p class="mt-1 font-bold text-moss text-lg">Aduk merata</p>
+                                <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">Pastikan larutan homogen sebelum disemprot atau dikocorkan ke media.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex gap-5 sm:gap-8 items-start">
+                            <span class="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sprout text-white text-sm font-bold ring-4 ring-white shadow-md">3</span>
+                            <div class="flex-1 min-w-0 pt-0.5 text-left">
+                                <span class="text-sm font-semibold text-sprout uppercase tracking-wide">Langkah 3</span>
+                                <p class="mt-1 font-bold text-moss text-lg">Aplikasi ke tanaman</p>
+                                <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">Semprot sisi bawah daun di pagi hari, atau kocor perlahan hingga media lembap.</p>
+                            </div>
+                        </li>
+                        <li class="relative flex gap-5 sm:gap-8 items-start">
+                            <span class="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white border-2 border-leaf text-leaf text-sm font-bold ring-4 ring-white shadow-md">4</span>
+                            <div class="flex-1 min-w-0 pt-0.5 text-left">
+                                <span class="text-sm font-semibold text-sprout uppercase tracking-wide">Langkah 4</span>
+                                <p class="mt-1 font-bold text-moss text-lg">Ulangi jadwal</p>
+                                <p class="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">Terapkan 2–4× sebulan pada fase vegetatif; kurangi frekuensi saat berbunga bila perlu.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Testimoni -->
+        <section id="testimoni" class="py-20 sm:py-24 bg-gradient-to-b from-mintlight to-emerald-100/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-leaf tracking-tight text-center">Testimoni pembeli</h2>
+                <p class="mt-3 text-center text-slate-600">Cerita singkat dari pelanggan yang memakai GreenGrow (contoh).</p>
+
+                <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="rounded-2xl bg-white p-7 shadow-lg shadow-emerald-900/5 ring-1 ring-emerald-100">
+                        <div class="flex text-amber-400 text-lg" aria-label="5 bintang">★★★★★</div>
+                        <p class="mt-4 text-slate-700 leading-relaxed">
+                            “Cabai di polybag jadi lebih hijau dan buahnya lebih merata. Saya pakai seminggu sekali kocor.”
+                        </p>
+                        <p class="mt-6 text-sm font-semibold text-moss">Rina K. — Depok</p>
+                    </article>
+                    <article class="rounded-2xl bg-white p-7 shadow-lg shadow-emerald-900/5 ring-1 ring-emerald-100">
+                        <div class="flex text-amber-400 text-lg" aria-label="5 bintang">★★★★★</div>
+                        <p class="mt-4 text-slate-700 leading-relaxed">
+                            “Untuk monstera dan pothos indoor, daun baru keluar lebih cepat. Baunya tidak mengganggu.”
+                        </p>
+                        <p class="mt-6 text-sm font-semibold text-moss">Andi P. — Jakarta Selatan</p>
+                    </article>
+                    <article class="rounded-2xl bg-white p-7 shadow-lg shadow-emerald-900/5 ring-1 ring-emerald-100 sm:col-span-2 lg:col-span-1">
+                        <div class="flex text-amber-400 text-lg" aria-label="4 bintang">★★★★☆</div>
+                        <p class="mt-4 text-slate-700 leading-relaxed">
+                            “Hasil bagus di sawi organik kecil-kecilan. Perlu sabar 2–3 minggu baru kelihatan bedanya.”
+                        </p>
+                        <p class="mt-6 text-sm font-semibold text-moss">Pak Maman — Bogor</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Hubungi kami + Maps -->
+        <section id="kontak" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-bold text-leaf tracking-tight text-center">Hubungi kami</h2>
+                <p class="mt-3 text-center text-slate-600 max-w-2xl mx-auto">
+                    Kunjungi toko atau hubungi tim sales untuk stok, pengiriman, dan kemitraan.
+                </p>
+
+                <div class="mt-14 grid lg:grid-cols-2 gap-10 items-stretch">
+                    <div class="rounded-2xl border border-emerald-100 bg-mintlight/50 p-8 lg:p-10">
+                        <h3 class="text-xl font-bold text-moss">Kontak &amp; jam operasional</h3>
+                        <ul class="mt-6 space-y-4 text-slate-700">
+                            <li class="flex gap-3">
+                                <span class="text-lg" aria-hidden="true">📍</span>
+                                <span>
+                                    <strong class="text-leaf block">Alamat toko (contoh)</strong>
+                                    Jl. Kebun Raya No. 12, Kel. Sempur, Kec. Bogor Tengah, Kota Bogor 16129
+                                </span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-lg" aria-hidden="true">📞</span>
+                                <span>
+                                    <strong class="text-leaf block">Telepon / WhatsApp</strong>
+                                    <a href="https://wa.me/6281234567890" class="text-sprout underline decoration-sprout/40 hover:decoration-sprout">+62 812-3456-7890</a>
+                                </span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-lg" aria-hidden="true">✉️</span>
+                                <span>
+                                    <strong class="text-leaf block">Email</strong>
+                                    <a href="mailto:halo@greengrow.id" class="text-sprout underline decoration-sprout/40 hover:decoration-sprout">halo@greengrow.id</a>
+                                </span>
+                            </li>
+                            <li class="flex gap-3">
+                                <span class="text-lg" aria-hidden="true">🕐</span>
+                                <span>
+                                    <strong class="text-leaf block">Jam buka</strong>
+                                    Senin–Sabtu 08.00–17.00 WIB · Minggu tutup
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="rounded-2xl overflow-hidden border border-emerald-100 shadow-lg shadow-emerald-900/10 min-h-[320px]">
+                        <iframe
+                            title="Peta lokasi toko GreenGrow (contoh — Bogor)"
+                            class="w-full h-full min-h-[320px] lg:min-h-[400px]"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.4586826542184!2d106.79957331431493!3d-6.597090995228849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c5a5bbf13bc1%3A0xd63f5b7bfab2b34!2sKebun%20Raya%20Bogor!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="bg-forest text-emerald-100/90 border-t border-emerald-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+                <div>
+                    <a href="#" class="flex items-center gap-2 text-white font-bold text-lg">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-sprout/20 text-sprout">🌿</span>
+                        GreenGrow
+                    </a>
+                    <p class="mt-3 text-sm text-emerald-200/80 max-w-md">
+                        Pupuk organik cair untuk tanaman sehat dan lingkungan terjaga. Isi dan harga pada halaman ini bersifat contoh untuk kebutuhan demo.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-6 text-sm">
+                    <a href="#tentang" class="hover:text-white transition">Tentang</a>
+                    <a href="#unggul" class="hover:text-white transition">Unggul &amp; kekurangan</a>
+                    <a href="#cara" class="hover:text-white transition">Cara pakai</a>
+                    <a href="#kontak" class="hover:text-white transition">Kontak</a>
+                </div>
+            </div>
+            <div class="mt-10 pt-8 border-t border-emerald-800/60 text-sm text-emerald-300/70 flex flex-col sm:flex-row sm:justify-between gap-4">
+                <p>© <span id="year"></span> GreenGrow. Seluruh hak dilindungi.</p>
+                <p>Landing page contoh — ganti teks, video, dan peta sesuai bisnis Anda.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Terima kasih! Data ini hanya demo di browser — sambungkan formulir ke backend atau layanan formulir untuk produksi.");
+        });
+    </script>
+</body>
+
+</html>

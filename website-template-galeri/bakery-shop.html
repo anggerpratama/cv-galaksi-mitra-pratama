@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rose & Crumb Bakery — Artisan Breads & Pastries</title>
+  <meta name="description" content="Fresh daily bakery — sourdough, viennoiserie, and custom cakes. Visit Rose & Crumb Bakery." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: '#9AB17A',
+            'sage-light': '#C3CC9B',
+            butter: '#E4DFB5',
+            cream: '#FBE8CE',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="font-sans text-stone-800 bg-cream antialiased">
+  <!-- Header -->
+  <header class="relative min-h-[min(100vh,920px)] flex flex-col">
+    <div
+      class="absolute inset-0 bg-cover bg-center bg-no-repeat"
+      style="background-image: url('https://images.pexels.com/photos/3650434/pexels-photo-3650434.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1920');"
+      aria-hidden="true"
+    ></div>
+    <div
+      class="absolute inset-0 bg-gradient-to-br from-sage/85 via-sage-light/80 to-butter/75"
+      aria-hidden="true"
+    ></div>
+    <div class="relative z-10 flex-1 flex flex-col">
+      <nav class="flex items-center justify-between px-6 md:px-12 lg:px-16 py-6 text-cream">
+        <a href="#" class="font-display text-2xl md:text-3xl font-semibold tracking-tight">Rose &amp; Crumb</a>
+        <ul class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+          <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+          <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
+          <li><a href="#testimony" class="hover:text-white transition-colors">Stories</a></li>
+          <li><a href="#find-us" class="hover:text-white transition-colors">Find us</a></li>
+        </ul>
+      </nav>
+      <div class="flex-1 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center px-6 md:px-12 lg:px-16 pb-16 pt-4 max-w-7xl mx-auto w-full">
+        <div class="text-cream space-y-6">
+          <p class="text-sm uppercase tracking-[0.25em] text-cream/90 font-medium">Est. 2018 · Artisan bakery</p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white drop-shadow-sm">
+            Warm ovens, honest ingredients, and bread worth the queue.
+          </h1>
+          <p class="text-lg text-cream/95 max-w-xl leading-relaxed">
+            We bake in small batches every morning—sourdough, croissants, and seasonal tarts—using local flour and butter. Stop by for coffee and a slice of something good.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a
+              href="#find-us"
+              class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-cream text-sage font-semibold text-sm uppercase tracking-wider hover:bg-white transition-colors shadow-lg"
+            >
+              Visit the shop
+            </a>
+            <a
+              href="#gallery"
+              class="inline-flex items-center justify-center px-6 py-3 rounded-full border-2 border-cream/80 text-cream font-semibold text-sm uppercase tracking-wider hover:bg-cream/10 transition-colors"
+            >
+              See the menu
+            </a>
+          </div>
+        </div>
+        <div class="w-full max-w-md mx-auto lg:mx-0 lg:justify-self-end">
+          <div class="rounded-2xl bg-cream/95 backdrop-blur-sm p-8 shadow-2xl border border-white/50 text-stone-800">
+            <h2 class="font-display text-2xl font-semibold text-sage mb-1">Contact &amp; order</h2>
+            <p class="text-sm text-stone-600 mb-6">Tell us what you need—we’ll reply within one business day.</p>
+            <form class="space-y-4" action="#" method="post">
+              <div>
+                <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Name</label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  class="w-full rounded-lg border border-stone-200 bg-white px-4 py-2.5 text-stone-800 placeholder-stone-400 focus:border-sage focus:ring-2 focus:ring-sage/30 outline-none transition-shadow"
+                  placeholder="Your name"
+                />
+              </div>
+              <div>
+                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  class="w-full rounded-lg border border-stone-200 bg-white px-4 py-2.5 text-stone-800 placeholder-stone-400 focus:border-sage focus:ring-2 focus:ring-sage/30 outline-none transition-shadow"
+                  placeholder="you@example.com"
+                />
+              </div>
+              <div>
+                <label for="order" class="block text-xs font-semibold uppercase tracking-wider text-stone-500 mb-1">Order / message</label>
+                <textarea
+                  id="order"
+                  name="message"
+                  rows="4"
+                  required
+                  class="w-full rounded-lg border border-stone-200 bg-white px-4 py-2.5 text-stone-800 placeholder-stone-400 focus:border-sage focus:ring-2 focus:ring-sage/30 outline-none transition-shadow resize-y min-h-[100px]"
+                  placeholder="Pickup date, items, dietary notes…"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full rounded-full bg-sage text-white font-semibold py-3 text-sm uppercase tracking-wider hover:bg-sage/90 transition-colors shadow-md"
+              >
+                Send request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-gradient-to-b from-butter/40 to-cream">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="order-2 lg:order-1">
+          <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border-4 border-white">
+            <img
+              src="https://images.pexels.com/photos/3650434/pexels-photo-3650434.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800"
+              alt="Fresh bread and pastries at the bakery counter"
+              class="w-full h-full object-cover"
+              width="800"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 space-y-6">
+          <p class="text-sage font-semibold uppercase tracking-widest text-sm">About us</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold text-stone-900 leading-tight">
+            A neighborhood bakery built on slow fermentation and fast smiles.
+          </h2>
+          <p class="text-stone-600 leading-relaxed">
+            <strong class="text-stone-800">Rose &amp; Crumb</strong> started as a weekend market stall and grew into a corner shop where regulars know the bakers by name. We stone-mill a portion of our grains, source eggs from a farm twenty minutes away, and never rush our sourdough—just flour, water, salt, and time.
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-4 pt-2">
+            <li class="rounded-xl bg-white/80 p-4 border border-sage-light/50 shadow-sm">
+              <span class="font-display text-3xl font-bold text-sage">8+</span>
+              <p class="text-sm text-stone-600 mt-1">Years baking in the neighborhood</p>
+            </li>
+            <li class="rounded-xl bg-white/80 p-4 border border-sage-light/50 shadow-sm">
+              <span class="font-display text-3xl font-bold text-sage">40</span>
+              <p class="text-sm text-stone-600 mt-1">Daily rotating pastries &amp; loaves</p>
+            </li>
+            <li class="rounded-xl bg-white/80 p-4 border border-sage-light/50 shadow-sm">
+              <span class="font-display text-3xl font-bold text-sage">6am</span>
+              <p class="text-sm text-stone-600 mt-1">Doors open, coffee brewing</p>
+            </li>
+            <li class="rounded-xl bg-white/80 p-4 border border-sage-light/50 shadow-sm">
+              <span class="font-display text-3xl font-bold text-sage">100%</span>
+              <p class="text-sm text-stone-600 mt-1">Real butter in every croissant</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-cream">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-sage font-semibold uppercase tracking-widest text-sm mb-3">Our menu</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-stone-900 mb-4">From the oven today</h2>
+        <p class="text-stone-600">A glimpse of what’s cooling on the racks—seasonal picks change weekly.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&q=80"
+              alt="Sourdough loaf"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Country sourdough</span>
+            <p class="text-sm text-stone-500 mt-1">Stone-milled wheat, 24hr cold proof</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&q=80"
+              alt="Croissants"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Butter croissants</span>
+            <p class="text-sm text-stone-500 mt-1">Laminated daily, flaky layers</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80"
+              alt="Chocolate cake slice"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Cocoa celebration cake</span>
+            <p class="text-sm text-stone-500 mt-1">Order ahead for parties</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+              alt="Cinnamon rolls"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Brown-butter rolls</span>
+            <p class="text-sm text-stone-500 mt-1">Weekend special, sells out fast</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=600&q=80"
+              alt="Fruit tart"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Seasonal fruit tart</span>
+            <p class="text-sm text-stone-500 mt-1">Vanilla custard, local berries</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.pexels.com/photos/890577/pexels-photo-890577.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+              alt="Baguettes"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Parisian baguette</span>
+            <p class="text-sm text-stone-500 mt-1">Crisp crust, airy crumb</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.pexels.com/photos/205961/pexels-photo-205961.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+              alt="Danish pastry"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Cheese &amp; herb Danish</span>
+            <p class="text-sm text-stone-500 mt-1">Savory morning favorite</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.pexels.com/photos/890577/pexels-photo-890577.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+              alt="Cookies"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Salted chocolate cookies</span>
+            <p class="text-sm text-stone-500 mt-1">By the half-dozen</p>
+          </figcaption>
+        </figure>
+        <figure class="group rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 bg-white">
+          <div class="aspect-square overflow-hidden">
+            <img
+              src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600"
+              alt="Layer cake"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="p-4 text-center">
+            <span class="font-display text-xl font-semibold text-stone-900">Honey lavender cake</span>
+            <p class="text-sm text-stone-500 mt-1">Spring menu highlight</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="text-center mt-12">
+        <a
+          href="#find-us"
+          class="inline-flex items-center justify-center px-8 py-3.5 rounded-full border-2 border-sage text-sage font-semibold text-sm uppercase tracking-wider hover:bg-sage hover:text-white transition-colors"
+        >
+          View more
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimony -->
+  <section id="testimony" class="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-gradient-to-b from-sage-light/30 to-butter/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-sage font-semibold uppercase tracking-widest text-sm mb-3">Testimonials</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-stone-900 mb-4">Words from happy guests</h2>
+        <p class="text-stone-600">We’re grateful for every loaf shared around a kitchen table.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <blockquote class="rounded-2xl bg-white p-8 shadow-lg border border-sage-light/40 flex flex-col">
+          <p class="text-stone-700 leading-relaxed flex-1">
+            “The croissants ruin every other croissant for you—in the best way. I detour past on my commute at least twice a week.”
+          </p>
+          <footer class="mt-6 pt-6 border-t border-butter">
+            <cite class="not-italic font-semibold text-stone-900">Maya Chen</cite>
+            <p class="text-sm text-stone-500">Regular since 2019</p>
+          </footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white p-8 shadow-lg border border-sage-light/40 flex flex-col md:scale-[1.02] md:shadow-xl">
+          <p class="text-stone-700 leading-relaxed flex-1">
+            “Ordered a birthday cake with barely a week’s notice—they nailed the flavor and the frosting looked like something from a magazine.”
+          </p>
+          <footer class="mt-6 pt-6 border-t border-butter">
+            <cite class="not-italic font-semibold text-stone-900">James Okonkwo</cite>
+            <p class="text-sm text-stone-500">Custom cake client</p>
+          </footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white p-8 shadow-lg border border-sage-light/40 flex flex-col">
+          <p class="text-stone-700 leading-relaxed flex-1">
+            “Quiet music, smell of bread, kind staff. This is our Saturday ritual with the kids—the almond bear claws disappear before we get home.”
+          </p>
+          <footer class="mt-6 pt-6 border-t border-butter">
+            <cite class="not-italic font-semibold text-stone-900">Elena &amp; Rob Hart</cite>
+            <p class="text-sm text-stone-500">Neighborhood family</p>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Find us -->
+  <section id="find-us" class="py-20 md:py-28 px-6 md:px-12 lg:px-16 bg-cream">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-sage font-semibold uppercase tracking-widest text-sm mb-3">Find us</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-stone-900 mb-4">Visit or say hello</h2>
+        <p class="text-stone-600">We’re on a leafy side street with a few tables outside when the weather cooperates.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-10 items-stretch">
+        <div class="rounded-2xl bg-white p-8 md:p-10 shadow-lg border border-sage-light/40 space-y-8">
+          <div>
+            <h3 class="font-display text-xl font-semibold text-sage mb-2">Email</h3>
+            <a href="mailto:hello@roseandcrumb.example" class="text-stone-800 hover:text-sage font-medium break-all">hello@roseandcrumb.example</a>
+            <p class="text-sm text-stone-500 mt-2">For orders and questions—we read everything.</p>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-semibold text-sage mb-2">Location</h3>
+            <address class="not-italic text-stone-700 leading-relaxed">
+              142 Maple Lane<br />
+              Riverside District<br />
+              Cityville, ST 12345
+            </address>
+            <p class="text-sm text-stone-500 mt-3"><strong class="text-stone-700">Hours:</strong> Mon–Sat 6am–6pm · Sun 7am–3pm</p>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=142+Maple+Lane+Cityville"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 text-sage font-semibold hover:underline"
+          >
+            Open in Google Maps
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="rounded-2xl overflow-hidden shadow-lg border border-sage-light/40 min-h-[320px] lg:min-h-0">
+          <iframe
+            title="Rose &amp; Crumb Bakery on Google Maps"
+            class="w-full h-full min-h-[320px] lg:min-h-[400px]"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.184133389008!2d-73.98811768459398!3d40.75889597932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1610000000000!5m2!1sen!2sus"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-sage text-cream px-6 md:px-12 lg:px-16 py-14">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-10">
+        <div>
+          <p class="font-display text-2xl font-semibold text-white">Rose &amp; Crumb</p>
+          <p class="mt-3 text-cream/90 text-sm max-w-xs leading-relaxed">
+            Small-batch bakery. Big on flavor, light on fuss.
+          </p>
+        </div>
+        <nav aria-label="Footer">
+          <ul class="flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium uppercase tracking-wider">
+            <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+            <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
+            <li><a href="#testimony" class="hover:text-white transition-colors">Stories</a></li>
+            <li><a href="#find-us" class="hover:text-white transition-colors">Find us</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="mt-12 pt-8 border-t border-sage-light/50 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-sm text-cream/80">
+        <p>© <span id="y"></span> Rose &amp; Crumb Bakery. All rights reserved.</p>
+        <p class="text-cream/70">Baked fresh daily. Dummy content for demo.</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

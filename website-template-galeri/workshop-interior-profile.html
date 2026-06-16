@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Kayu &amp; Ruang | Desain Interior &amp; Implementasi Profesional</title>
+    <meta name="description"
+        content="Studio desain interior dan implementasi pekerjaan untuk hunian, kantor, dan komersial—nuansa mewah dengan detail presisi." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        walnut: {
+                            50: "#faf7f2",
+                            100: "#f3ebe0",
+                            200: "#e4d4c4",
+                            300: "#d1b89f",
+                            400: "#b8977a",
+                            500: "#a67c52",
+                            600: "#8f6647",
+                            700: "#75513b",
+                            800: "#614334",
+                            900: "#4f382d",
+                            950: "#2c1810"
+                        },
+                        brass: { DEFAULT: "#c9a66b", light: "#e4cfa0", dark: "#9a7340" }
+                    },
+                    fontFamily: {
+                        display: ["Georgia", "Cambria", "Times New Roman", "serif"],
+                        sans: ["ui-sans-serif", "system-ui", "Segoe UI", "Roboto", "sans-serif"]
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 1.2s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-walnut-50 text-walnut-900 antialiased">
+
+    <!-- Ganti 6281234567890 dengan nomor WhatsApp bisnis Anda -->
+    <a id="wa-cta"
+        href="https://wa.me/6281234567890?text=Halo%20Atelier%20Kayu%20%26%20Ruang%2C%20saya%20ingin%20konsultasi%20desain%20interior."
+        target="_blank" rel="noopener noreferrer"
+        class="fixed bottom-6 right-6 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-walnut-900/30 transition hover:scale-105 hover:shadow-xl"
+        aria-label="Chat WhatsApp">
+        <svg class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- 1. Header / Hero — carousel latar -->
+    <header class="relative min-h-screen flex flex-col">
+        <div class="absolute inset-0 overflow-hidden bg-walnut-950" aria-hidden="true">
+            <div class="hero-slide active"
+                style="background-image: linear-gradient(to bottom, rgba(44,24,16,0.75), rgba(44,24,16,0.55)), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1920&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(to bottom, rgba(44,24,16,0.75), rgba(44,24,16,0.55)), url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(to bottom, rgba(44,24,16,0.75), rgba(44,24,16,0.55)), url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(to bottom, rgba(44,24,16,0.75), rgba(44,24,16,0.55)), url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1920&q=80');">
+            </div>
+        </div>
+
+        <nav
+            class="relative z-20 flex items-center justify-between px-6 py-5 md:px-10 lg:px-14 border-b border-white/10 bg-walnut-950/40 backdrop-blur-md">
+            <a href="#" class="font-display text-xl md:text-2xl tracking-tight text-walnut-100">
+                Atelier Kayu <span class="text-brass">&amp;</span> Ruang
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-walnut-200">
+                <a href="#jasa" class="hover:text-brass-light transition">Jasa</a>
+                <a href="#pengalaman" class="hover:text-brass-light transition">Pengalaman</a>
+                <a href="#tentang" class="hover:text-brass-light transition">Tentang</a>
+                <a href="#kontak" class="hover:text-brass-light transition">Kontak</a>
+            </div>
+            <a href="#kontak"
+                class="rounded-full border border-brass/50 bg-walnut-900/50 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-brass-light hover:bg-walnut-800/70 transition md:hidden">Kontak</a>
+        </nav>
+
+        <div class="relative z-10 flex flex-1 items-center px-6 md:px-10 lg:px-14 py-20 md:py-28">
+            <div class="max-w-3xl">
+                <p
+                    class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/20 px-4 py-1.5 text-sm text-brass-light backdrop-blur-sm">
+                    <span class="h-px w-8 bg-brass"></span>
+                    Desain interior · Implementasi berkualitas
+                </p>
+                <h1 class="mt-6 font-display text-4xl md:text-5xl lg:text-6xl font-normal leading-tight text-walnut-50">
+                    Ruang yang <span class="text-brass italic">bercerita</span>, dibangun dengan tangan ahli
+                </h1>
+                <p class="mt-6 text-lg md:text-xl text-walnut-200/95 max-w-xl leading-relaxed">
+                    Dari konsep sketsa hingga furniture terpasang—kami hadirkan nuansa hangat dan mewah untuk hunian,
+                    kantor, maupun bisnis Anda. Konsultasi pertama tanpa komitmen.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/6281234567890?text=Halo%20Atelier%20Kayu%20%26%20Ruang%2C%20saya%20ingin%20diskusi%20proyek%20interior."
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center gap-2 rounded-full bg-brass px-8 py-4 text-base font-semibold text-walnut-950 shadow-lg shadow-black/30 transition hover:bg-brass-light">
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                        </svg>
+                        Hubungi via WhatsApp
+                    </a>
+                    <a href="#jasa"
+                        class="inline-flex items-center justify-center rounded-full border border-walnut-300/40 bg-white/5 px-8 py-4 text-base font-semibold text-walnut-100 backdrop-blur-sm transition hover:bg-white/10">
+                        Lihat layanan kami
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div
+            class="relative z-10 flex justify-center gap-2 pb-8"
+            id="hero-dots"
+            aria-hidden="true">
+            <span class="h-2 w-2 rounded-full bg-brass transition-opacity opacity-100 hero-dot"></span>
+            <span class="h-2 w-2 rounded-full bg-walnut-300/80 transition-opacity opacity-40 hero-dot"></span>
+            <span class="h-2 w-2 rounded-full bg-walnut-300/80 transition-opacity opacity-40 hero-dot"></span>
+            <span class="h-2 w-2 rounded-full bg-walnut-300/80 transition-opacity opacity-40 hero-dot"></span>
+        </div>
+    </header>
+
+    <!-- 2. Jasa -->
+    <section id="jasa" class="py-20 md:py-28 px-6 md:px-10 lg:px-14 bg-walnut-100/60">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-2xl">
+                <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brass-dark">Apa yang kami tawarkan</p>
+                <h2 class="mt-3 font-display text-3xl md:text-4xl text-walnut-950">Jasa desain &amp; realisasi interior
+                </h2>
+                <p class="mt-4 text-walnut-800 leading-relaxed">
+                    Kami menyatukan visi arsitektur ruang dengan eksekusi lapangan agar hasil akhir selaras dengan
+                    konsep—tanpa kompromis pada material dan detail kerajinan.
+                </p>
+            </div>
+
+            <div class="mt-14 grid md:grid-cols-2 gap-8 lg:gap-12">
+                <article
+                    class="group rounded-2xl border border-walnut-200 bg-walnut-50 p-8 md:p-10 shadow-md shadow-walnut-900/5 transition hover:border-brass/40 hover:shadow-lg">
+                    <div class="h-12 w-12 rounded-xl bg-walnut-900 text-brass flex items-center justify-center text-xl font-display">
+                        I
+                    </div>
+                    <h3 class="mt-6 font-display text-2xl text-walnut-950">Desain interior konsep lengkap</h3>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Studi ruang, mood board, palet warna, pemilihan material kayu &amp; tekstil, serta gambar kerja
+                        untuk renovasi maupun pembangunan baru. Setiap elemen dirancang agar fungsional dan estetis.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-sm text-walnut-800">
+                        <li class="flex gap-2"><span class="text-brass">✓</span> Survey lokasi &amp; briefing kebutuhan</li>
+                        <li class="flex gap-2"><span class="text-brass">✓</span> 3D visual &amp; revisi konsep</li>
+                        <li class="flex gap-2"><span class="text-brass">✓</span> BoQ &amp; sumber material</li>
+                    </ul>
+                </article>
+                <article
+                    class="group rounded-2xl border border-walnut-200 bg-walnut-50 p-8 md:p-10 shadow-md shadow-walnut-900/5 transition hover:border-brass/40 hover:shadow-lg">
+                    <div class="h-12 w-12 rounded-xl bg-walnut-900 text-brass flex items-center justify-center text-xl font-display">
+                        II
+                    </div>
+                    <h3 class="mt-6 font-display text-2xl text-walnut-950">Implementasi &amp; pengawasan proyek</h3>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Tim tukang dan supervisor kami mengeksekusi desain ke bentuk nyata—pemasangan kitchen set,
+                        partisi, plafon, custom furniture, hingga finishing. Jadwal terukur dan komunikasi transparan.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-sm text-walnut-800">
+                        <li class="flex gap-2"><span class="text-brass">✓</span> Koordinasi kontraktor &amp; logistik</li>
+                        <li class="flex gap-2"><span class="text-brass">✓</span> Quality control tiap tahap</li>
+                        <li class="flex gap-2"><span class="text-brass">✓</span> Serah terima &amp; garansi kerja</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Pengalaman (3 item zigzag + testimoni) -->
+    <section id="pengalaman" class="py-20 md:py-28 px-6 md:px-10 lg:px-14 bg-walnut-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto">
+                <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brass-dark">Portofolio terpilih</p>
+                <h2 class="mt-3 font-display text-3xl md:text-4xl text-walnut-950">Pengalaman kami</h2>
+                <p class="mt-4 text-walnut-700 leading-relaxed">
+                    Cuplikan proyek yang telah kami tangani—from urban apartment hingga ruang komersial bergaya kontemporer.
+                </p>
+            </div>
+
+            <!-- Item 1: gambar kiri -->
+            <div class="mt-16 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+                <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-xl shadow-walnut-900/15 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80"
+                        alt="Residensial modern kayu dan beton" class="w-full h-full object-cover" loading="lazy" />
+                </div>
+                <div class="order-1 lg:order-2">
+                    <span class="text-xs font-semibold text-brass-dark uppercase tracking-wider">Residensial · Jakarta
+                        Selatan</span>
+                    <h3 class="mt-2 font-display text-2xl md:text-3xl text-walnut-950">Townhouse tiga lantai—ala
+                        Scandinavian warm</h3>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Kami merancang ulang area keluarga dan pantry dengan dominasi kayu oak, lighting indirect, serta
+                        storage tersembunyi. Implementasi mencakup custom kabinet, tangga floating, dan akustik ruang
+                        kerja di lantai atas—selesai dalam 14 minggu.
+                    </p>
+                    <blockquote
+                        class="mt-8 border-l-4 border-brass bg-walnut-100/80 pl-6 pr-4 py-4 rounded-r-xl text-walnut-800 italic">
+                        “Detail sambungan kayu dan finishing sangat rapi. Tim responsif; ruang terasa jauh lebih luas dan
+                        hangat.”
+                        <footer class="mt-3 not-italic text-sm font-semibold text-walnut-950">— Ratna W., pemilik
+                            properti</footer>
+                    </blockquote>
+                </div>
+            </div>
+
+            <!-- Item 2: gambar kanan -->
+            <div class="mt-20 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+                <div>
+                    <span class="text-xs font-semibold text-brass-dark uppercase tracking-wider">Komersial · Bandung</span>
+                    <h3 class="mt-2 font-display text-2xl md:text-3xl text-walnut-950">Kafe specialty—nuansa industrial
+                        refined</h3>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Desain konsep “urban loft” dengan permukaan exposed brick faux, bar counter solid surface, dan area
+                        duduk booth. Implementasi meliputi MEP ringan, signage interior, serta instalasi lampu track
+                        untuk highlight menu.
+                    </p>
+                    <blockquote
+                        class="mt-8 border-l-4 border-brass bg-walnut-100/80 pl-6 pr-4 py-4 rounded-r-xl text-walnut-800 italic">
+                        “Konsep branding kami terbawa konsisten. Pengunjung sering memuji ambience—not too dark, tetap
+                        premium.”
+                        <footer class="mt-3 not-italic text-sm font-semibold text-walnut-950">— Adi K., co-founder
+                            kafe</footer>
+                    </blockquote>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-xl shadow-walnut-900/15 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=900&q=80"
+                        alt="Interior kafe modern" class="w-full h-full object-cover" loading="lazy" />
+                </div>
+            </div>
+
+            <!-- Item 3: gambar kiri -->
+            <div class="mt-20 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+                <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-xl shadow-walnut-900/15 aspect-[4/3]">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=900&q=80"
+                        alt="Ruang kantor modern" class="w-full h-full object-cover" loading="lazy" />
+                </div>
+                <div class="order-1 lg:order-2">
+                    <span class="text-xs font-semibold text-brass-dark uppercase tracking-wider">Korporat · Surabaya</span>
+                    <h3 class="mt-2 font-display text-2xl md:text-3xl text-walnut-950">Kantor direksi &amp; ruang rapat
+                        eksekutif</h3>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Pembangunan partisi kaca frame hitam, meja meeting custom, dan panel akustik textile. Fokus pada
+                        privasi akustik dan tampilan korporat yang tenang dengan aksen kulit dan logam brushed.
+                    </p>
+                    <blockquote
+                        class="mt-8 border-l-4 border-brass bg-walnut-100/80 pl-6 pr-4 py-4 rounded-r-xl text-walnut-800 italic">
+                        “Deadline ketat, tapi deliver sesuai mockup. Stakeholder puas dengan kualitas joinery.”
+                        <footer class="mt-3 not-italic text-sm font-semibold text-walnut-950">— Lina M., VP Operasional
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="#kontak"
+                    class="inline-flex items-center justify-center rounded-full border-2 border-walnut-800 bg-transparent px-8 py-3.5 text-sm font-semibold uppercase tracking-wider text-walnut-900 transition hover:bg-walnut-900 hover:text-walnut-50">
+                    Lihat pengalaman lainnya
+                </a>
+                <p class="mt-3 text-sm text-walnut-600">Ajukan undangan presentasi portofolio lengkap melalui kontak di
+                    bawah.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Tentang kami -->
+    <section id="tentang" class="py-20 md:py-28 px-6 md:px-10 lg:px-14 bg-walnut-950 text-walnut-200">
+        <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div class="lg:col-span-5 rounded-2xl overflow-hidden border border-walnut-700/50 shadow-2xl aspect-[3/4] max-h-[520px]">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80"
+                    alt="Detail material interior" class="w-full h-full object-cover opacity-90" loading="lazy" />
+            </div>
+            <div class="lg:col-span-7">
+                <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brass">Tentang kami</p>
+                <h2 class="mt-3 font-display text-3xl md:text-4xl text-walnut-50">Studio yang menghargai material,
+                    ketepatan, dan kehangatan ruang</h2>
+                <p class="mt-6 text-walnut-300 leading-relaxed">
+                    <strong class="text-walnut-100">Atelier Kayu &amp; Ruang</strong> didirikan oleh praktisi interior dan
+                    mitra tukang senior dengan pengalaman gabungan lebih dari satu dekade. Kami percaya desain bagus harus
+                    bisa diwujudkan dengan nyaman di lapangan—oleh karena itu layanan desain dan implementasi kami
+                    berjalan dalam satu alur tim yang sama.
+                </p>
+                <p class="mt-4 text-walnut-300 leading-relaxed">
+                    Nilai kami: transparansi estimasi biaya, dokumentasi progres rutin, dan komitmen pada standar
+                    keselamatan kerja. Proyek kami tersebar di Jabodetabek, Bandung, dan Surabaya (contoh wilayah kerja).
+                </p>
+                <dl class="mt-10 grid sm:grid-cols-3 gap-6 text-center sm:text-left">
+                    <div class="rounded-xl bg-walnut-900/50 p-5 border border-walnut-800">
+                        <dt class="text-3xl font-display text-brass">12+</dt>
+                        <dd class="mt-1 text-sm text-walnut-400">Tahun gabungan tim</dd>
+                    </div>
+                    <div class="rounded-xl bg-walnut-900/50 p-5 border border-walnut-800">
+                        <dt class="text-3xl font-display text-brass">180+</dt>
+                        <dd class="mt-1 text-sm text-walnut-400">Ruangan selesai</dd>
+                    </div>
+                    <div class="rounded-xl bg-walnut-900/50 p-5 border border-walnut-800">
+                        <dt class="text-3xl font-display text-brass">50+</dt>
+                        <dd class="mt-1 text-sm text-walnut-400">Klien puas</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Hubungi kami -->
+    <section id="kontak" class="py-20 md:py-28 px-6 md:px-10 lg:px-14 bg-walnut-100/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-14 lg:gap-20">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-[0.2em] text-brass-dark">Hubungi kami</p>
+                    <h2 class="mt-3 font-display text-3xl md:text-4xl text-walnut-950">Mari rencanakan ruang impian Anda
+                    </h2>
+                    <p class="mt-4 text-walnut-700 leading-relaxed">
+                        Isi formulir atau hubungi langsung. Kami akan menjadwalkan konsultasi singkat untuk memahami luas
+                        proyek dan gaya yang Anda inginkan.
+                    </p>
+                    <ul class="mt-10 space-y-6 text-walnut-800">
+                        <li class="flex gap-4">
+                            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-walnut-900 text-brass text-sm font-bold" aria-hidden="true">A</span>
+                            <div>
+                                <p class="font-semibold text-walnut-950">Alamat studio (contoh)</p>
+                                <p class="text-sm mt-1">Jl. Kayu Jati Raya No. 18, Kel. Menteng, Jakarta Pusat—10310</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-walnut-900 text-brass text-sm font-bold" aria-hidden="true">@</span>
+                            <div>
+                                <p class="font-semibold text-walnut-950">Email</p>
+                                <a class="text-sm mt-1 text-brass-dark hover:underline" href="mailto:studio@atelierkayu.id">studio@atelierkayu.id</a>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-walnut-900 text-brass text-sm font-bold" aria-hidden="true">T</span>
+                            <div>
+                                <p class="font-semibold text-walnut-950">Telepon / WhatsApp</p>
+                                <a class="text-sm mt-1 text-brass-dark hover:underline" href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a>
+                            </div>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-walnut-900 text-brass text-sm font-bold" aria-hidden="true">J</span>
+                            <div>
+                                <p class="font-semibold text-walnut-950">Jam kunjungan</p>
+                                <p class="text-sm mt-1">Sen–Jum: 09.00–17.00 WIB · Sab: perjanjian</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rounded-2xl border border-walnut-200 bg-walnut-50 p-8 md:p-10 shadow-lg shadow-walnut-900/5">
+                    <form id="form-kontak" class="space-y-5" action="#" method="post">
+                        <div>
+                            <label for="nama" class="block text-sm font-medium text-walnut-900">Nama lengkap</label>
+                            <input type="text" id="nama" name="nama" required
+                                class="mt-1.5 w-full rounded-lg border border-walnut-300 bg-white px-4 py-3 text-walnut-900 placeholder:text-walnut-400 focus:border-brass-dark focus:outline-none focus:ring-2 focus:ring-brass/30"
+                                placeholder="Nama Anda" />
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-walnut-900">Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="mt-1.5 w-full rounded-lg border border-walnut-300 bg-white px-4 py-3 text-walnut-900 placeholder:text-walnut-400 focus:border-brass-dark focus:outline-none focus:ring-2 focus:ring-brass/30"
+                                placeholder="email@domain.com" />
+                        </div>
+                        <div>
+                            <label for="telepon" class="block text-sm font-medium text-walnut-900">Nomor telepon</label>
+                            <input type="tel" id="telepon" name="telepon"
+                                class="mt-1.5 w-full rounded-lg border border-walnut-300 bg-white px-4 py-3 text-walnut-900 placeholder:text-walnut-400 focus:border-brass-dark focus:outline-none focus:ring-2 focus:ring-brass/30"
+                                placeholder="08xx" />
+                        </div>
+                        <div>
+                            <label for="pesan" class="block text-sm font-medium text-walnut-900">Ceritakan kebutuhan proyek</label>
+                            <textarea id="pesan" name="pesan" rows="4" required
+                                class="mt-1.5 w-full rounded-lg border border-walnut-300 bg-white px-4 py-3 text-walnut-900 placeholder:text-walnut-400 focus:border-brass-dark focus:outline-none focus:ring-2 focus:ring-brass/30 resize-y"
+                                placeholder="Jenis ruang, luas perkiraan, kota, dan timeline (contoh)"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full rounded-full bg-walnut-900 py-3.5 text-sm font-semibold uppercase tracking-wider text-brass-light transition hover:bg-walnut-800">
+                            Kirim pesan
+                        </button>
+                        <p class="text-xs text-walnut-600 text-center">Ini formulir contoh statis. Sambungkan ke backend
+                            atau layanan formulir untuk menerima data.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="border-t border-walnut-200 bg-walnut-100 px-6 md:px-10 lg:px-14 py-12">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+            <div>
+                <p class="font-display text-xl text-walnut-950">Atelier Kayu <span class="text-brass-dark">&amp;</span>
+                    Ruang</p>
+                <p class="mt-2 text-sm text-walnut-600 max-w-md">Desain interior dan implementasi untuk hunian, kantor,
+                    serta ruang komersial—dengan sentuhan material natural yang elegan.</p>
+            </div>
+            <nav class="flex flex-wrap gap-6 text-sm text-walnut-700">
+                <a href="#jasa" class="hover:text-walnut-950 transition">Jasa</a>
+                <a href="#pengalaman" class="hover:text-walnut-950 transition">Pengalaman</a>
+                <a href="#tentang" class="hover:text-walnut-950 transition">Tentang</a>
+                <a href="#kontak" class="hover:text-walnut-950 transition">Kontak</a>
+            </nav>
+        </div>
+        <div class="max-w-6xl mx-auto mt-10 pt-8 border-t border-walnut-200/80 flex flex-col sm:flex-row sm:justify-between gap-4 text-xs text-walnut-500">
+            <p>© <span id="tahun"></span> Atelier Kayu &amp; Ruang. Hak cipta dilindungi.</p>
+            <p>Landing page contoh • Ganti konten &amp; nomor WhatsApp sesuai bisnis Anda.</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            var slides = document.querySelectorAll(".hero-slide");
+            var dots = document.querySelectorAll(".hero-dot");
+            var i = 0;
+            function setSlide(index) {
+                slides.forEach(function (s, j) {
+                    s.classList.toggle("active", j === index);
+                });
+                dots.forEach(function (d, j) {
+                    d.classList.toggle("opacity-100", j === index);
+                    d.classList.toggle("opacity-40", j !== index);
+                });
+            }
+            setInterval(function () {
+                i = (i + 1) % slides.length;
+                setSlide(i);
+            }, 5500);
+            document.getElementById("tahun").textContent = new Date().getFullYear();
+
+            document.getElementById("form-kontak").addEventListener("submit", function (e) {
+                e.preventDefault();
+                alert("Terima kasih atas pesan Anda. (Contoh: sambungkan formulir ke server atau email service.)");
+            });
+        })();
+    </script>
+</body>
+
+</html>

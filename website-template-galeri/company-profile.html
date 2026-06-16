@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexora Digital Studio | Konsultan IT & Pengembangan Teknologi</title>
+    <meta name="description"
+        content="Konsultan IT untuk bisnis Anda—website, aplikasi enterprise, mobile, dan solusi digital terintegrasi." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#0f172a",
+                        mist: "#f8fafc",
+                        accent: "#6366f1",
+                        accentSoft: "#a5b4fc",
+                        mint: "#14b8a6"
+                    },
+                    animation: {
+                        float: "float 6s ease-in-out infinite",
+                        "float-delayed": "float 7s ease-in-out infinite 1s",
+                        "float-slow": "float 8s ease-in-out infinite 0.5s"
+                    },
+                    keyframes: {
+                        float: {
+                            "0%, 100%": { transform: "translateY(0) rotate(0deg)" },
+                            "50%": { transform: "translateY(-18px) rotate(3deg)" }
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+
+<body class="bg-mist text-slate-800 antialiased">
+    <!-- WhatsApp (contoh) -->
+    <!-- Ganti 6281234567890 dengan nomor bisnis Anda -->
+
+    <!-- 1. Header / Hero -->
+    <header class="relative min-h-[90vh] flex items-center overflow-hidden bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950">
+        <!-- Grid pattern overlay -->
+        <div class="absolute inset-0 opacity-[0.07]"
+            style="background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 48px 48px;">
+        </div>
+
+        <!-- Floating icons -->
+        <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+            <span
+                class="absolute left-[8%] top-[22%] text-4xl text-indigo-400/40 animate-float select-none">⚡</span>
+            <span
+                class="absolute right-[12%] top-[18%] text-3xl text-teal-400/35 animate-float-delayed select-none">◇</span>
+            <span
+                class="absolute left-[18%] bottom-[28%] text-2xl text-violet-400/40 animate-float-slow select-none">◈</span>
+            <span
+                class="absolute right-[22%] bottom-[20%] text-4xl text-cyan-400/30 animate-float select-none">◎</span>
+            <span
+                class="absolute left-1/2 top-[15%] -translate-x-1/2 text-2xl text-white/20 animate-float-delayed select-none">✦</span>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-6 py-24 md:py-28 text-center md:text-left">
+            <p
+                class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm font-medium text-indigo-200 backdrop-blur-sm">
+                <span class="h-2 w-2 rounded-full bg-mint animate-pulse"></span>
+                Konsultan IT untuk pertumbuhan bisnis Anda
+            </p>
+            <h1 class="mt-6 text-4xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.1] max-w-4xl mx-auto md:mx-0">
+                Kembangkan bisnis dengan <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-cyan-200 to-teal-300">solusi teknologi</span> yang tepat sasaran
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-slate-300 max-w-2xl mx-auto md:mx-0 leading-relaxed">
+                Kami membantu pemilik bisnis merancang, membangun, dan mengadopsi teknologi informasi—dari
+                website hingga sistem enterprise—agar operasional lebih efisien dan pelanggan lebih puas.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="https://wa.me/6281234567890?text=Halo%20Nexora%2C%20saya%20ingin%20konsultasi%20tentang%20solusi%20IT%20untuk%20bisnis%20saya"
+                    target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 to-violet-600 px-8 py-4 font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:brightness-110 hover:shadow-indigo-500/40">
+                    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.143 5.407h-.004a9.87 9.87 0 01-5.549-1.637L2 21.5l1.454-4.337A9.955 9.955 0 0112.158 3c5.476 0 9.92 4.444 9.92 9.92 0 2.614-1.012 5.08-2.849 6.926a9.825 9.825 0 01-6.92 2.863z" />
+                    </svg>
+                    Konsultasi via WhatsApp
+                </a>
+                <a href="#tentang-kami"
+                    class="inline-flex items-center justify-center rounded-xl border border-white/25 px-8 py-4 font-semibold text-white/90 transition hover:bg-white/10">
+                    Pelajari layanan kami
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Tentang Kami -->
+    <section id="tentang-kami" class="py-20 md:py-28">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Tentang kami</p>
+                    <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-900">Mitra strategis digital untuk
+                        pengambil keputusan bisnis</h2>
+                    <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+                        <strong class="text-slate-800">Nexora Digital Studio</strong> adalah perusahaan konsultan IT yang
+                        berfokus pada transformasi digital untuk UMKM, startup, dan korporasi. Kami tidak hanya
+                        menulis kode—kami memetakan kebutuhan bisnis, memilih arsitektur yang tepat, dan mendampingi
+                        adopsi teknologi agar investasi IT Anda terukur dan berkelanjutan.
+                    </p>
+                    <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+                        Tim kami terdiri dari konsultan sistem, developer full-stack, dan ahli integrasi yang telah
+                        menyelesaikan puluhan proyek lintas industri.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200/80">
+                        <p class="text-3xl font-extrabold text-indigo-600">50+</p>
+                        <p class="mt-2 text-sm font-medium text-slate-600">Proyek selesai</p>
+                    </div>
+                    <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200/80">
+                        <p class="text-3xl font-extrabold text-teal-600">8 th</p>
+                        <p class="mt-2 text-sm font-medium text-slate-600">Pengalaman tim inti</p>
+                    </div>
+                    <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-200/80 col-span-2">
+                        <p class="text-3xl font-extrabold text-violet-600">98%</p>
+                        <p class="mt-2 text-sm font-medium text-slate-600">Klien melanjutkan kerja sama atau referensi
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Highlighted Projects -->
+    <section id="proyek" class="py-20 md:py-28 bg-white border-y border-slate-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Proyek unggulan</p>
+                <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-900">Tiga karya yang paling kami banggakan
+                </h2>
+                <p class="mt-4 text-slate-600">Studi kasus nyata dengan dampak bisnis yang terukur dan kepuasan klien
+                    penuh.</p>
+            </div>
+            <div class="mt-14 grid md:grid-cols-3 gap-8">
+                <article class="group flex flex-col rounded-2xl bg-mist p-8 ring-1 ring-slate-200/80 transition hover:ring-indigo-200 hover:shadow-lg">
+                    <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Retail & logistik</span>
+                    <h3 class="mt-3 text-xl font-bold text-slate-900">SERP inventori multi-gudang</h3>
+                    <p class="mt-3 flex-1 text-slate-600 text-sm leading-relaxed">
+                        Sistem manajemen stok dan pesanan terintegrasi untuk jaringan ritel dengan 12 cabang—sinkron
+                        real-time dan laporan otomatis untuk manajemen.
+                    </p>
+                    <blockquote class="mt-6 border-l-4 border-indigo-500 pl-4 text-sm italic text-slate-700">
+                        “Tim Nexora memahami operasional kami dari hari pertama. Go-live tepat waktu dan staf kami
+                        langsung produktif. <strong class="not-italic">Sangat puas, full five stars.</strong>”
+                    </blockquote>
+                    <p class="mt-2 text-xs font-semibold text-slate-500">— Budi Santoso, Direktur Operasional, PT Mitra
+                        Niaga Jaya</p>
+                </article>
+                <article class="group flex flex-col rounded-2xl bg-mist p-8 ring-1 ring-slate-200/80 transition hover:ring-indigo-200 hover:shadow-lg">
+                    <span class="text-xs font-bold uppercase tracking-wider text-violet-600">Fintech</span>
+                    <h3 class="mt-3 text-xl font-bold text-slate-900">Portal kemitraan & API pembayaran</h3>
+                    <p class="mt-3 flex-1 text-slate-600 text-sm leading-relaxed">
+                        Platform onboarding mitra dengan dashboard analitik dan integrasi gateway pembayaran yang
+                        memenuhi standar keamanan industri.
+                    </p>
+                    <blockquote class="mt-6 border-l-4 border-violet-500 pl-4 text-sm italic text-slate-700">
+                        “Audit keamanan lulus tanpa revisi besar. Komunikasi transparan dan dokumentasi rapi. Ini
+                        partner IT yang kami cari—<strong class="not-italic">kepuasan 100%.</strong>”
+                    </blockquote>
+                    <p class="mt-2 text-xs font-semibold text-slate-500">— Lina Wijaya, CTO, PayLink Indonesia Digital
+                    </p>
+                </article>
+                <article class="group flex flex-col rounded-2xl bg-mist p-8 ring-1 ring-slate-200/80 transition hover:ring-indigo-200 hover:shadow-lg">
+                    <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Pendidikan</span>
+                    <h3 class="mt-3 text-xl font-bold text-slate-900">LMS & aplikasi mobile siswa</h3>
+                    <p class="mt-3 flex-1 text-slate-600 text-sm leading-relaxed">
+                        Learning management system dengan aplikasi iOS/Android untuk 5000+ pengguna aktif, offline-first
+                        untuk area sinyal terbatas.
+                    </p>
+                    <blockquote class="mt-6 border-l-4 border-teal-500 pl-4 text-sm italic text-slate-700">
+                        “Orang tua dan guru feedback-nya positif semua. Nexora mendampingi dari workshop requirement
+                        sampai training admin. <strong class="not-italic">Tim kami bangga dengan hasilnya.</strong>”
+                    </blockquote>
+                    <p class="mt-2 text-xs font-semibold text-slate-500">— dr. Ahmad Hidayat, Kepala Yayasan Cemerlang
+                        Bersama</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Pengalaman Kami -->
+    <section id="pengalaman" class="py-20 md:py-28">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-start">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Pengalaman kami</p>
+                    <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-900">Akar di konsultan IT, fokus pada
+                        bisnis Anda</h2>
+                    <p class="mt-5 text-slate-600 leading-relaxed">
+                        Sejak 2017 kami membantu klien menyusun roadmap TI, memilih stack yang scalable, dan menghindari
+                        utang teknis yang mahal. Pengalaman lintas sektor—perdagangan, jasa profesional, kesehatan,
+                        pendidikan, dan manufaktur ringan—memungkinkan kami membawa praktik terbaik tanpa templat yang
+                        kaku.
+                    </p>
+                </div>
+                <ul class="space-y-4">
+                    <li class="flex gap-4 rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200/80">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-indigo-600 font-bold">1</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900">Discovery &amp; arsitektur</h3>
+                            <p class="text-sm text-slate-600 mt-1">Workshop kebutuhan, diagram sistem, estimasi biaya &
+                                waktu yang realistis.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4 rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200/80">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-teal-100 text-teal-600 font-bold">2</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900">Pengembangan &amp; kualitas</h3>
+                            <p class="text-sm text-slate-600 mt-1">Agile sprint, code review, pengujian otomatis, dan
+                                dokumentasi API.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4 rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-200/80">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-violet-100 text-violet-600 font-bold">3</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900">Go-live &amp; dukungan</h3>
+                            <p class="text-sm text-slate-600 mt-1">Deployment, monitoring, SLA dukungan, dan iterasi
+                                berdasarkan metrik.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Jasa -->
+    <section id="jasa" class="py-20 md:py-28 bg-gradient-to-b from-slate-900 to-indigo-950 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <p class="text-sm font-semibold uppercase tracking-wider text-indigo-300">Jasa yang kami tawarkan</p>
+                <h2 class="mt-3 text-3xl md:text-4xl font-bold">Kategori solusi IT untuk setiap tahap bisnis</h2>
+                <p class="mt-4 text-slate-300">Dari presensi online hingga sistem inti operasional—dirancang sesuai
+                    skala dan anggaran Anda.</p>
+            </div>
+            <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">🌐</div>
+                    <h3 class="text-lg font-bold">Pembuatan website</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">Company profile, landing page, toko online,
+                        dan portal korporat dengan SEO &amp; performa optimal.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">🏢</div>
+                    <h3 class="text-lg font-bold">Aplikasi enterprise</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">ERP ringan, CRM, HRIS, dashboard BI, dan
+                        workflow otomatis antar departemen.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">📱</div>
+                    <h3 class="text-lg font-bold">Aplikasi mobile</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">iOS &amp; Android (native atau cross-platform)
+                        untuk mitra, lapangan, atau pelanggan akhir.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">🔌</div>
+                    <h3 class="text-lg font-bold">Integrasi &amp; API</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">Menghubungkan software existing, payment
+                        gateway, logistik, dan layanan pihak ketiga.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">☁️</div>
+                    <h3 class="text-lg font-bold">Cloud &amp; DevOps</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">Migrasi cloud, CI/CD, monitoring, dan
+                        hardening keamanan infrastruktur.</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm hover:bg-white/10 transition">
+                    <div class="text-2xl mb-3" aria-hidden="true">🛡️</div>
+                    <h3 class="text-lg font-bold">Konsultasi IT</h3>
+                    <p class="mt-2 text-sm text-slate-300 leading-relaxed">Audit sistem, due diligence teknologi,
+                        pelatihan tim, dan advisory CTO on-demand.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="kontak" class="py-20 md:py-28 bg-mist">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+                <div>
+                    <p class="text-sm font-semibold uppercase tracking-wider text-indigo-600">Contact us</p>
+                    <h2 class="mt-3 text-3xl md:text-4xl font-bold text-slate-900">Mari diskusikan kebutuhan IT bisnis Anda
+                    </h2>
+                    <p class="mt-4 text-slate-600 leading-relaxed">
+                        Tim kami merespons inquiry kerja pada hari kerja. Untuk respon cepat, gunakan WhatsApp atau isi
+                        formulir di samping.
+                    </p>
+                    <dl class="mt-8 space-y-5 text-slate-700">
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-slate-500">Alamat kantor</dt>
+                            <dd class="mt-1 font-medium">Gedung Graha Nusantara Lt. 7, Jl. MH Thamrin No. 59<br>Jakarta
+                                Pusat 10350, Indonesia</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-slate-500">Email</dt>
+                            <dd class="mt-1"><a href="mailto:hello@nexoradigital.example"
+                                    class="font-medium text-indigo-600 hover:underline">hello@nexoradigital.example</a>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-slate-500">Telepon &amp; WhatsApp
+                            </dt>
+                            <dd class="mt-1 font-medium">+62 812-3456-7890</dd>
+                        </div>
+                        <div>
+                            <dt class="text-xs font-bold uppercase tracking-wide text-slate-500">Jam operasional</dt>
+                            <dd class="mt-1">Senin–Jumat, 09.00–18.00 WIB</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="rounded-2xl bg-white p-8 shadow-lg ring-1 ring-slate-200/80">
+                    <h3 class="text-lg font-bold text-slate-900">Form permintaan informasi</h3>
+                    <p class="mt-1 text-sm text-slate-500">Data contoh; sambungkan ke backend atau layanan formulir
+                        sesuai kebutuhan Anda.</p>
+                    <form id="contact-form" class="mt-6 space-y-4" action="#" method="post" novalidate>
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-slate-700">Nama lengkap</label>
+                            <input type="text" id="name" name="name" required
+                                class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition"
+                                placeholder="Nama Anda" />
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-slate-700">Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition"
+                                placeholder="anda@perusahaan.com" />
+                        </div>
+                        <div>
+                            <label for="company" class="block text-sm font-medium text-slate-700">Perusahaan / organisasi
+                                (opsional)</label>
+                            <input type="text" id="company" name="company"
+                                class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition"
+                                placeholder="Nama bisnis" />
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-slate-700">Jenis kebutuhan</label>
+                            <select id="service" name="service"
+                                class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition bg-white">
+                                <option value="">Pilih kategori</option>
+                                <option value="website">Pembuatan website</option>
+                                <option value="enterprise">Aplikasi enterprise</option>
+                                <option value="mobile">Aplikasi mobile</option>
+                                <option value="integration">Integrasi &amp; API</option>
+                                <option value="cloud">Cloud &amp; DevOps</option>
+                                <option value="consulting">Konsultasi IT</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-slate-700">Pesan</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="mt-1 w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 outline-none transition resize-y"
+                                placeholder="Ceritakan ringkas kebutuhan atau jadwal meeting yang diinginkan"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full rounded-xl bg-indigo-600 px-6 py-3.5 font-semibold text-white transition hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            Kirim permintaan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Terima kasih! Ini demo statis—hubungkan formulir ke server atau layanan seperti Formspree untuk pengiriman email nyata.");
+        });
+    </script>
+
+    <!-- 7. Footer -->
+    <footer class="border-t border-slate-200 bg-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+                <div>
+                    <p class="text-xl font-bold text-slate-900">Nexora Digital Studio</p>
+                    <p class="mt-2 text-sm text-slate-600 max-w-md">Konsultan IT &amp; pengembangan solusi digital untuk
+                        bisnis yang ingin tumbuh dengan teknologi yang tepat.</p>
+                </div>
+                <nav class="flex flex-wrap gap-6 text-sm font-medium text-slate-600" aria-label="Footer">
+                    <a href="#tentang-kami" class="hover:text-indigo-600">Tentang</a>
+                    <a href="#proyek" class="hover:text-indigo-600">Proyek</a>
+                    <a href="#jasa" class="hover:text-indigo-600">Jasa</a>
+                    <a href="#kontak" class="hover:text-indigo-600">Kontak</a>
+                    <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer"
+                        class="hover:text-indigo-600">WhatsApp</a>
+                </nav>
+            </div>
+            <p class="mt-10 pt-8 border-t border-slate-100 text-center text-sm text-slate-500">
+                © <span id="y"></span> Nexora Digital Studio. Contoh data untuk company profile—sesuaikan nama, alamat,
+                dan kontak dengan data perusahaan Anda.
+            </p>
+        </div>
+        <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    </footer>
+</body>
+
+</html>

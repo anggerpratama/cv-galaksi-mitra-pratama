@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /website-template-galeri/
+
+# Sitemap
+Sitemap: https://galaksimitrapratama.com/sitemap.xml

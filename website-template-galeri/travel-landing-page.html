@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JelajahNusa Travel - Liburan Seru di Indonesia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: "#0ea5e9",
+                        sun: "#f59e0b",
+                        coral: "#fb7185",
+                        leaf: "#22c55e"
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+
+<body class="bg-slate-50 text-slate-800">
+    <header class="relative min-h-screen">
+        <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?auto=format&fit=crop&w=1600&q=80"
+            alt="Pemandangan pantai tropis Indonesia" class="absolute inset-0 h-full w-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-r from-sky-900/80 via-blue-800/60 to-cyan-700/60"></div>
+
+        <nav class="relative z-10 mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-6 text-white">
+            <h1 class="text-2xl font-extrabold tracking-wide">JelajahNusa Travel</h1>
+            <a href="#kontak"
+                class="rounded-full bg-sun px-5 py-2 text-sm font-semibold text-white transition hover:bg-amber-400">
+                Konsultasi Gratis
+            </a>
+        </nav>
+
+        <div class="relative z-10 mx-auto flex min-h-[80vh] max-w-6xl items-center px-6 pb-16 pt-10">
+            <div class="max-w-2xl text-white">
+                <p class="mb-3 inline-block rounded-full bg-white/20 px-4 py-1 text-sm font-medium backdrop-blur">
+                    Paket Liburan Domestik Terbaik
+                </p>
+                <h2 class="text-4xl font-black leading-tight md:text-6xl">
+                    Wujudkan Liburan Impianmu Menjelajahi Keindahan Indonesia
+                </h2>
+                <p class="mt-5 text-base text-slate-100 md:text-lg">
+                    Mulai dari pantai eksotis, pegunungan sejuk, hingga wisata budaya yang berkesan.
+                    Kami siap bantu rencanakan perjalanan yang aman, nyaman, dan penuh cerita.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="#kontak"
+                        class="rounded-full bg-coral px-6 py-3 font-semibold text-white transition hover:bg-rose-400">
+                        Booking Sekarang
+                    </a>
+                    <a href="#galeri"
+                        class="rounded-full border border-white px-6 py-3 font-semibold text-white transition hover:bg-white hover:text-sky-700">
+                        Lihat Destinasi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="tentang" class="mx-auto max-w-6xl px-6 py-20">
+            <div class="grid items-center gap-10 md:grid-cols-2">
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-ocean">Tentang Kami</p>
+                    <h3 class="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">
+                        Partner Perjalanan Terpercaya Untuk Jelajah Nusantara
+                    </h3>
+                    <p class="mt-5 leading-relaxed text-slate-600">
+                        JelajahNusa Travel adalah agen perjalanan yang fokus menghadirkan pengalaman wisata terbaik
+                        di berbagai destinasi favorit Indonesia. Tim kami berpengalaman dalam menyusun itinerary
+                        fleksibel, akomodasi nyaman, dan aktivitas seru sesuai kebutuhan pelanggan.
+                    </p>
+                    <p class="mt-4 leading-relaxed text-slate-600">
+                        Dengan layanan ramah dan transparan, kami membantu perjalanan keluarga, honeymoon, outing
+                        kantor, hingga solo trip agar lebih praktis dan menyenangkan.
+                    </p>
+                </div>
+                <div class="overflow-hidden rounded-3xl shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1000&q=80"
+                        alt="Tim travel agency sedang berdiskusi" class="h-full w-full object-cover" />
+                </div>
+            </div>
+        </section>
+
+        <section id="galeri" class="bg-gradient-to-br from-cyan-50 to-rose-50 py-20">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="mb-12 text-center">
+                    <p class="text-sm font-bold uppercase tracking-widest text-coral">Galeri Destinasi</p>
+                    <h3 class="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">
+                        Pilihan Destinasi Favorit + Estimasi Harga
+                    </h3>
+                    <p class="mx-auto mt-4 max-w-2xl text-slate-600">
+                        Temukan paket wisata terbaik dengan harga estimasi yang bisa disesuaikan dengan kebutuhan
+                        perjalananmu.
+                    </p>
+                </div>
+
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <article
+                        class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                            alt="Bali" class="h-52 w-full object-cover" />
+                        <div class="p-5">
+                            <h4 class="text-xl font-bold">Bali Eksotis</h4>
+                            <p class="mt-2 text-sm text-slate-600">Pantai, sunset, budaya lokal, dan kuliner khas.</p>
+                            <p class="mt-4 font-semibold text-ocean">Estimasi mulai: Rp2.500.000 / orang</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=800&q=80"
+                            alt="Labuan Bajo" class="h-52 w-full object-cover" />
+                        <div class="p-5">
+                            <h4 class="text-xl font-bold">Labuan Bajo</h4>
+                            <p class="mt-2 text-sm text-slate-600">Island hopping, snorkeling, dan wisata Komodo.</p>
+                            <p class="mt-4 font-semibold text-ocean">Estimasi mulai: Rp4.200.000 / orang</p>
+                        </div>
+                    </article>
+
+                    <article
+                        class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1596401057633-54a8fe8ef647?auto=format&fit=crop&w=800&q=80"
+                            alt="Yogyakarta" class="h-52 w-full object-cover" />
+                        <div class="p-5">
+                            <h4 class="text-xl font-bold">Yogyakarta Heritage</h4>
+                            <p class="mt-2 text-sm text-slate-600">Candi, wisata budaya, dan pengalaman lokal.</p>
+                            <p class="mt-4 font-semibold text-ocean">Estimasi mulai: Rp1.800.000 / orang</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="layanan" class="mx-auto max-w-6xl px-6 py-20">
+            <div class="mb-12 text-center">
+                <p class="text-sm font-bold uppercase tracking-widest text-leaf">Layanan Kami</p>
+                <h3 class="mt-2 text-3xl font-extrabold text-slate-900 md:text-4xl">
+                    Solusi Lengkap Untuk Perjalananmu
+                </h3>
+            </div>
+
+            <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Paket Wisata Custom</h4>
+                    <p class="mt-2 text-sm text-slate-600">Itinerary fleksibel sesuai budget, durasi, dan preferensi
+                        destinasi.
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Tiket & Hotel</h4>
+                    <p class="mt-2 text-sm text-slate-600">Bantuan pemesanan tiket pesawat, kereta, serta hotel terbaik.
+                    </p>
+                </div>
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Tour Guide Lokal</h4>
+                    <p class="mt-2 text-sm text-slate-600">Didampingi pemandu berpengalaman untuk pengalaman yang lebih
+                        seru.</p>
+                </div>
+                <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                    <h4 class="text-lg font-bold text-slate-900">Dokumentasi Perjalanan</h4>
+                    <p class="mt-2 text-sm text-slate-600">Tambahan layanan foto dan video untuk mengabadikan momen
+                        liburan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="bg-slate-900 py-20 text-white">
+            <div class="mx-auto grid max-w-6xl gap-10 px-6 md:grid-cols-2">
+                <div>
+                    <p class="text-sm font-bold uppercase tracking-widest text-cyan-300">Hubungi Kami</p>
+                    <h3 class="mt-2 text-3xl font-extrabold md:text-4xl">Siap Liburan? Konsultasi Sekarang</h3>
+                    <p class="mt-4 text-slate-300">
+                        Tim kami siap membantu rekomendasi destinasi, estimasi biaya, dan jadwal perjalanan terbaik.
+                    </p>
+
+                    <div class="mt-8 space-y-3 text-slate-200">
+                        <p><span class="font-semibold">Alamat:</span> Jl. Sudirman No. 88, Jakarta Pusat, Indonesia</p>
+                        <p><span class="font-semibold">Telepon:</span> +62 812-3456-7890</p>
+                        <p><span class="font-semibold">Email:</span> halo@jelajahnusa.id</p>
+                        <p><span class="font-semibold">Jam Operasional:</span> Senin - Sabtu, 08.00 - 20.00 WIB</p>
+                    </div>
+                </div>
+
+                <form class="rounded-2xl bg-white p-6 text-slate-800 shadow-lg">
+                    <h4 class="text-xl font-bold">Form Booking / Pertanyaan</h4>
+                    <div class="mt-4 space-y-4">
+                        <div>
+                            <label for="nama" class="mb-1 block text-sm font-medium">Nama Lengkap</label>
+                            <input id="nama" type="text" placeholder="Masukkan nama Anda"
+                                class="w-full rounded-lg border border-slate-300 px-3 py-2 outline-none ring-cyan-300 focus:ring" />
+                        </div>
+                        <div>
+                            <label for="email" class="mb-1 block text-sm font-medium">Email</label>
+                            <input id="email" type="email" placeholder="nama@email.com"
+                                class="w-full rounded-lg border border-slate-300 px-3 py-2 outline-none ring-cyan-300 focus:ring" />
+                        </div>
+                        <div>
+                            <label for="destinasi" class="mb-1 block text-sm font-medium">Destinasi Impian</label>
+                            <input id="destinasi" type="text" placeholder="Contoh: Bali / Raja Ampat"
+                                class="w-full rounded-lg border border-slate-300 px-3 py-2 outline-none ring-cyan-300 focus:ring" />
+                        </div>
+                        <div>
+                            <label for="pesan" class="mb-1 block text-sm font-medium">Pesan</label>
+                            <textarea id="pesan" rows="4" placeholder="Ceritakan kebutuhan perjalanan Anda..."
+                                class="w-full rounded-lg border border-slate-300 px-3 py-2 outline-none ring-cyan-300 focus:ring"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full rounded-lg bg-ocean px-4 py-3 font-semibold text-white transition hover:bg-sky-500">
+                            Kirim Permintaan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-950 py-6 text-center text-sm text-slate-300">
+        <p>&copy; 2026 JelajahNusa Travel. Semua hak dilindungi.</p>
+    </footer>
+</body>
+
+</html>
