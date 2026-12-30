@@ -1,38 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://galaksimitrapratama.com/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/"/>
+    <lastmod>2026-12-30</lastmod>
   </url>
-
-  <url>
-    <loc>https://galaksimitrapratama.com/jasa-pembuatan-website/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/jasa-pembuatan-website/"/>
-  </url>
-
-  <url>
-    <loc>https://galaksimitrapratama.com/jasa-pembuatan-aplikasi/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/jasa-pembuatan-aplikasi/"/>
-  </url>
-
   <url>
     <loc>https://galaksimitrapratama.com/partnership.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/partnership.html"/>
+    <lastmod>2026-12-30</lastmod>
   </url>
-
+  <url>
+    <loc>https://galaksimitrapratama.com/artikel/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/harga-jasa-pembuatan-aplikasi-android/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/jasa-pembuatan-aplikasi/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/jasa-pembuatan-website-company-profile/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/jasa-pembuatan-website/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/artikel/biaya-pembuatan-website/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/artikel/contoh-website-company-profile/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/e-lkpj-jawa-timur/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/mojosadean/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/portal-satria-ropem/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/posting-pintar/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://galaksimitrapratama.com/portofolio/simasker-jawa-timur/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
 </urlset>
