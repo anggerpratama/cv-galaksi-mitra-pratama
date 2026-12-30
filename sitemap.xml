@@ -5,7 +5,7 @@
 
   <url>
     <loc>https://galaksimitrapratama.com/</loc>
-    <lastmod>2026-05-21</lastmod>
+    <lastmod>2026-10-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/"/>
@@ -13,7 +13,7 @@
 
   <url>
     <loc>https://galaksimitrapratama.com/jasa-pembuatan-website/</loc>
-    <lastmod>2026-06-07</lastmod>
+    <lastmod>2026-10-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/jasa-pembuatan-website/"/>
@@ -21,10 +21,18 @@
 
   <url>
     <loc>https://galaksimitrapratama.com/jasa-pembuatan-aplikasi/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2026-10-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/jasa-pembuatan-aplikasi/"/>
+  </url>
+
+  <url>
+    <loc>https://galaksimitrapratama.com/partnership.html</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://galaksimitrapratama.com/partnership.html"/>
   </url>
 
 </urlset>
